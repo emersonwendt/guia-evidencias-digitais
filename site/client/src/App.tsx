@@ -10,10 +10,12 @@ import Vitimas from "./pages/Vitimas";
 import Policiais from "./pages/Policiais";
 import Imprimir from "./pages/Imprimir";
 import { usePageTracking } from "./hooks/useAnalytics";
+import { useSeo } from "./hooks/useSeo";
 
 function Router() {
   // Track page views automatically
   usePageTracking();
+  useSeo();
   
   // make sure to consider if you need authentication for certain routes
   return (

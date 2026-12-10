@@ -11,7 +11,7 @@
     <meta name="keywords" content="evidências digitais, cibercrime, forense digital, cadeia de custódia, investigação digital, PIX fraude, preservação de provas, polícia civil, delegacia virtual, crimes digitais" />
     <meta name="author" content="Emerson Wendt" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://guiadeevidencias.com.br" />
+    <link rel="canonical" href="https://guiadeevidencias.com.br/" />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -20,45 +20,52 @@
     <meta property="og:description" content="Guia completo para vítimas de cibercrimes e protocolos profissionais para policiais na coleta inicial de evidências digitais." />
     <meta property="og:image" content="https://guiadeevidencias.com.br/og-image.png" />
     <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Guia de Evidências Digitais" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="theme-color" content="#1e3a8a" />
     
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://guiadeevidencias.com.br/" />
-    <meta property="twitter:title" content="Guia de Evidências Digitais | Preservação de Provas em Cibercrimes" />
-    <meta property="twitter:description" content="Guia completo para vítimas de cibercrimes e protocolos profissionais para policiais na coleta inicial de evidências digitais." />
-    <meta property="twitter:image" content="https://guiadeevidencias.com.br/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://guiadeevidencias.com.br/" />
+    <meta name="twitter:title" content="Guia de Evidências Digitais | Preservação de Provas em Cibercrimes" />
+    <meta name="twitter:description" content="Guia completo para vítimas de cibercrimes e protocolos profissionais para policiais na coleta inicial de evidências digitais." />
+    <meta name="twitter:image" content="https://guiadeevidencias.com.br/og-image.png" />
     
     <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Guia de Evidências Digitais",
-      "description": "Guia completo para vítimas de cibercrimes e protocolos profissionais para policiais na coleta inicial de evidências digitais",
-      "url": "https://guiadeevidencias.com.br",
-      "author": {
-        "@type": "Person",
-        "name": "Emerson Wendt",
-        "url": "https://www.linkedin.com/in/emersonwendt/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Instituto Codex Zero",
-        "url": "https://codexzero.org.br"
-      },
-      "inLanguage": "pt-BR",
-      "about": [
+      "@graph": [
         {
-          "@type": "Thing",
-          "name": "Forense Digital"
+          "@type": "WebSite",
+          "@id": "https://guiadeevidencias.com.br/#site",
+          "name": "Guia de Evidências Digitais",
+          "alternateName": "Guia de Evidências",
+          "url": "https://guiadeevidencias.com.br/",
+          "description": "Orientações gratuitas para vítimas de crimes na internet preservarem as provas e protocolo de coleta inicial de evidências digitais para policiais.",
+          "inLanguage": "pt-BR",
+          "author": { "@id": "https://guiadeevidencias.com.br/#autor" },
+          "publisher": { "@id": "https://codexzero.org.br/#instituto" },
+          "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+          "isAccessibleForFree": true,
+          "identifier": "https://doi.org/10.5281/zenodo.25060031",
+          "sameAs": ["https://github.com/emersonwendt/guia-evidencias-digitais", "https://doi.org/10.5281/zenodo.25060031"],
+          "about": ["Evidências digitais", "Crimes cibernéticos", "Cadeia de custódia", "Investigação criminal"]
         },
         {
-          "@type": "Thing",
-          "name": "Cibercrime"
+          "@type": "Person",
+          "@id": "https://guiadeevidencias.com.br/#autor",
+          "name": "Emerson Wendt",
+          "url": "https://www.linkedin.com/in/emersonwendt/",
+          "sameAs": ["https://orcid.org/0000-0002-0195-5445", "https://www.linkedin.com/in/emersonwendt/"]
         },
         {
-          "@type": "Thing",
-          "name": "Investigação Criminal"
+          "@type": "Organization",
+          "@id": "https://codexzero.org.br/#instituto",
+          "name": "Instituto Codex Zero",
+          "url": "https://codexzero.org.br",
+          "logo": "https://guiadeevidencias.com.br/images/codexzero-simbolo.png"
         }
       ]
     }
