@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Share2 } from "lucide-react";
+import { trackEvent } from "@/hooks/useAnalytics";
 
 interface ShareButtonsProps {
   title: string;
@@ -10,16 +11,19 @@ export default function ShareButtons({ title, description }: ShareButtonsProps) 
   const currentUrl = typeof window !== 'undefined' ? window.location.href : '';
   
   const shareOnWhatsApp = () => {
+    trackEvent(`compartilhar-whatsapp${window.location.pathname}`, "Compartilhar (WhatsApp)");
     const text = encodeURIComponent(`${title}\n\n${description}\n\n${currentUrl}`);
     window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
   };
 
   const shareOnFacebook = () => {
+    trackEvent(`compartilhar-facebook${window.location.pathname}`, "Compartilhar (Facebook)");
     const url = encodeURIComponent(currentUrl);
     window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank', 'noopener,noreferrer');
   };
 
   const shareOnTwitter = () => {
+    trackEvent(`compartilhar-twitter${window.location.pathname}`, "Compartilhar (Twitter)");
     const text = encodeURIComponent(title);
     const url = encodeURIComponent(currentUrl);
     window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank', 'noopener,noreferrer');

@@ -1,5 +1,6 @@
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { ExternalLink } from "lucide-react";
+import { trackEvent } from "@/hooks/useAnalytics";
 
 const delegacias = [
   { estado: "Acre", sigla: "AC", url: "https://delegaciavirtual.sinesp.gov.br/portal/" },
@@ -35,6 +36,7 @@ export default function DelegaciasDropdown() {
   const handleEstadoChange = (sigla: string) => {
     const delegacia = delegacias.find(d => d.sigla === sigla);
     if (delegacia) {
+      trackEvent(`delegacia-${delegacia.sigla}`, `Delegacia virtual (${delegacia.sigla})`);
       window.open(delegacia.url, '_blank', 'noopener,noreferrer');
     }
   };

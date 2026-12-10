@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Printer } from "lucide-react";
 import { useLocation } from "wouter";
-import { trackEvent } from "@/hooks/useAnalytics";
+import { trackEvent, marcarImpressaoPeloBotao } from "@/hooks/useAnalytics";
 
 /**
  * Gera o PDF pela impressão do navegador ("Salvar como PDF").
@@ -23,6 +23,7 @@ export function DownloadPdfButton({
 
   const handleClick = () => {
     trackEvent(`pdf-${type}`, "Salvar em PDF");
+    marcarImpressaoPeloBotao();
     if (type === "complete") {
       navigate("/imprimir");
       return;
