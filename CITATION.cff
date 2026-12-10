@@ -4,6 +4,14 @@ title: "Guia de Evidências Digitais: preservação de provas em crimes ciberné
 type: software
 version: 2.0.0
 date-released: 2026-12-10
+doi: 10.5281/zenodo.25060031
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25060031
+    description: "DOI de todas as versões (aponta sempre para a mais recente)"
+  - type: doi
+    value: 10.5281/zenodo.25060032
+    description: "DOI da versão 2.0.0"
 repository-code: "https://github.com/emersonwendt/guia-evidencias-digitais"
 url: "https://guiadeevidencias.com.br"
 license:

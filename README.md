@@ -1,5 +1,7 @@
 # Guia de Evidências Digitais
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25060031.svg)](https://doi.org/10.5281/zenodo.25060031)
+
 **Site:** <https://guiadeevidencias.com.br>
 
 Guia gratuito, em linguagem simples, para a **preservação de provas digitais** em crimes cibernéticos. Tem duas partes:
@@ -54,7 +56,7 @@ A contagem de acessos usa o [GoatCounter](https://www.goatcounter.com), que não
 
 Use o arquivo [CITATION.cff](CITATION.cff) (o GitHub mostra o botão "Cite this repository"). Em ABNT:
 
-> WENDT, Emerson. **Guia de Evidências Digitais**: preservação de provas em crimes cibernéticos. Versão 2.0.0. [*S. l.*]: Instituto Codex Zero, 2026. Disponível em: https://guiadeevidencias.com.br.
+> WENDT, Emerson. **Guia de Evidências Digitais**: preservação de provas em crimes cibernéticos. Versão 2.0.0. [*S. l.*]: Instituto Codex Zero, 2026. DOI: 10.5281/zenodo.25060031. Disponível em: https://guiadeevidencias.com.br.
 
 ## Sugestões e correções
 
