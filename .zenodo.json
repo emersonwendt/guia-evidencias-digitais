@@ -1,0 +1,31 @@
+{
+  "title": "Guia de Evidências Digitais: preservação de provas em crimes cibernéticos",
+  "upload_type": "software",
+  "description": "<p>Código e conteúdo do site <a href=\"https://guiadeevidencias.com.br\">guiadeevidencias.com.br</a>, um guia gratuito para a preservação de provas digitais em crimes cibernéticos.</p><p>Traz orientações para vítimas, passo a passo por tipo de crime e por plataforma (ameaças, golpes e PIX, phishing, conta invadida, WhatsApp, Instagram, Facebook, TikTok, X, Telegram, Discord e criptoativos), e um protocolo de coleta inicial de evidências digitais para policiais, com fluxograma operacional em português e inglês, checklist em três fases, normativas, preservação forense e conformidade com a cadeia de custódia. As duas partes podem ser salvas em PDF.</p><p>Código sob licença MIT; textos, glossário, fluxogramas e imagens sob CC BY-NC 4.0. Projeto complementar do Instituto Codex Zero.</p>",
+  "creators": [
+    {
+      "name": "Wendt, Emerson",
+      "orcid": "0000-0002-0195-5445",
+      "affiliation": "Instituto Codex Zero"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "language": "por",
+  "keywords": [
+    "evidências digitais",
+    "provas digitais",
+    "crimes cibernéticos",
+    "cadeia de custódia",
+    "investigação criminal",
+    "vítimas",
+    "polícia judiciária"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://guiadeevidencias.com.br",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ],
+  "version": "2.0.0"
+}

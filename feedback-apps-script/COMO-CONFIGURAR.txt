@@ -1,0 +1,15 @@
+FORMULÁRIO DE SUGESTÕES DO GUIA DE EVIDÊNCIAS (planilha + aviso por e-mail)
+
+1. Entre com a conta instituto@codexzero.org.br e crie uma planilha Google
+   chamada "Guia de Evidências - Sugestões".
+2. Na planilha: Extensões > Apps Script. Apague o conteúdo e cole o Codigo.gs desta pasta.
+   (Se quiser o aviso em outro e-mail, troque NOTIFICAR no topo.) Salve.
+3. Implantar > Nova implantação > tipo "App da Web":
+   - Executar como: Eu
+   - Quem pode acessar: Qualquer pessoa
+   Autorize quando pedir (planilha e envio de e-mail).
+4. Copie o URL do app da Web (termina em /exec) e passe para o Claude, que coloca em
+   site/client/src/lib/config.ts (FEEDBACK_URL) e republica o site.
+
+Enquanto FEEDBACK_URL estiver vazio, o botão "Enviar" do site abre o e-mail do visitante
+com a mensagem pronta para contato@codexzero.org.br.

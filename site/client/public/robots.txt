@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /imprimir
+
+Sitemap: https://guiadeevidencias.com.br/sitemap.xml
